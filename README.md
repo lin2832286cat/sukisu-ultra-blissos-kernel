@@ -70,6 +70,7 @@ sukisu-ultra-kernel/
 - [构建过程](docs/build.md) — 从零到可刷入内核的完整流程
 - [集成详解](docs/integrate.md) — 分支 / hook / KPM / 版本号机制
 - [踩坑排查](docs/troubleshooting.md) — 5 个坑的现象/根因/定位/解决
+- [问题与解决方案全记录](docs/problems-and-solutions.md) — 三层版本号 + 编译 9 坑 + 管理器 6 坑 + 死路 + 铁律 + 排障表
 
 ## 许可证
 

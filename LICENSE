@@ -1,0 +1,20 @@
+本仓库包含两部分，采用不同许可证（与 SukiSU Ultra 上游一致）：
+
+1. `scripts/`、`configs/`、`docs/`、`README.md` 等非内核文件：
+   **GPL-3.0-or-later**。
+
+   Copyright (C) 2026-2027 SukiSU Ultra kernel contributors.
+
+   This program is free software: you can redistribute it and/or modify
+   it under the terms of the GNU General Public License as published by
+   the Free Software Foundation, either version 3 of the License, or
+   (at your option) any later version.
+
+   SPDX-License-Identifier: GPL-3.0-or-later
+
+2. `kernel/` 目录下的内核文件（若有）：**GPL-2.0-only**，继承自
+   KernelSU / SukiSU 上游。
+
+完整许可文本见：
+- GPL-3.0：https://www.gnu.org/licenses/gpl-3.0.txt
+- GPL-2.0：https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt

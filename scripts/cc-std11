@@ -1,0 +1,9 @@
+#!/bin/sh
+# cc-std11 —— 强制 gnu11 编译包装器
+#
+# 用途：绕开 gcc-15 默认 -std=gnu23 把 false/bool 当关键字导致的编译失败。
+# 历史实证失败点：arch/x86/realmode/rm、boot/compressed、efi/libstub 三处。
+#
+# 用法：make CC=/path/cc-std11 HOSTCC=/path/cc-std11 bzImage modules
+
+exec "${REAL_CC:-gcc}" -std=gnu11 "$@"
